@@ -3,11 +3,11 @@
 
 const CFG = {
   team: [
-    { img: "assets/aslam.jpg",   en: "Muhammad Aslam", ur: "محمد اسلم",
+    { img: "aslam.jpg",   en: "Muhammad Aslam", ur: "محمد اسلم",
       role: { en: "Advocate, Sindh Bar Council", ur: "ایڈووکیٹ، سندھ بار کونسل" }, nums: ["0311-8952077"] },
-    { img: "assets/akram.jpg",   en: "Muhammad Akram", ur: "محمد اکرم",
+    { img: "akram.jpg",   en: "Muhammad Akram", ur: "محمد اکرم",
       role: { en: "Team member", ur: "ٹیم ممبر" }, nums: ["0311-2903410"] },
-    { img: "assets/shahzad.jpg", en: "Shahzad Ali", ur: "شہزاد علی",
+    { img: "shahzad.jpg", en: "Shahzad Ali", ur: "شہزاد علی",
       role: { en: "Team member", ur: "ٹیم ممبر" }, nums: ["0311-2719890", "0332-3813011"] }
   ],
   whatsapp: "0311-8952077",
