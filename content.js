@@ -11,7 +11,7 @@ const CFG = {
       role: { en: "Team member", ur: "ٹیم ممبر" }, nums: ["0311-2719890", "0332-3813011"] }
   ],
   whatsapp: "0311-8952077",
-  hours:   { en: "10:00 AM to 8:00 PM, daily", ur: "روزانہ صبح 10 بجے سے رات 8 بجے تک" },
+ hours: { en: "6:00 PM to 12:00 AM, daily", ur: "روزانہ شام 6 بجے سے رات 12 بجے تک" },
   address: { en: "", ur: "" }   /* office ka pata yahan likho. Khali ho to nazar nahi aayega */
 };
 
